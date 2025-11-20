@@ -1,1 +1,6 @@
 This text will be cloned first to the local repository.
+
+Then it will be merged with feature-branch, the push it back to the github repository.
+
+
+This is the chenged text.
